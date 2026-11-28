@@ -31,6 +31,7 @@ redirect_from:
 
 <div class="apple-music-embed">
   <iframe
+    loading="lazy"
     allow="autoplay *; encrypted-media *;"
     frameborder="0"
     height="150"
@@ -295,6 +296,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
 
 
 <div id="research" style="scroll-margin-top: 5rem;"></div>
+
+---
 
 # Peer-reviewed journal articles
 
