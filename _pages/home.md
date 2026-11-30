@@ -18,7 +18,7 @@ redirect_from:
         font-weight: 700;  /* 粗体 */
     }
   
- .apple-music-embed{width:100%;max-width:704px;height:120px;position:relative;overflow:hidden;border-radius:12px;background:#f7f6f3}.apple-music-embed img{display:block;width:100%;height:120px;object-fit:cover;pointer-events:none}.apple-music-play{position:absolute;right:18px;top:38px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#e9314e;color:#fff!important;text-decoration:none!important;box-shadow:0 3px 8px #8c24302a}.apple-music-play:hover{background:#c6203a}.apple-music-play:focus-visible{outline:3px solid #2563eb;outline-offset:4px}.apple-music-play svg{width:19px;height:19px;transform:translateX(1px);fill:currentColor}@media(max-width:600px){.apple-music-play{right:12px}}
+ .apple-music-embed{width:100%;max-width:704px;height:120px;position:relative;overflow:hidden;border-radius:16px;background:#fff;border:1px solid #f5f5f5;box-shadow:0 8px 24px rgba(0,0,0,.055)}.apple-music-embed img{display:block;width:100%;height:120px;object-fit:cover;pointer-events:none}.apple-music-play{position:absolute;right:18px;top:38px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#e9314e;color:#fff!important;text-decoration:none!important;box-shadow:0 3px 8px #8c24302a}.apple-music-play:hover{background:#c6203a}.apple-music-play:focus-visible{outline:3px solid #2563eb;outline-offset:4px}.apple-music-play svg{width:19px;height:19px;transform:translateX(1px);fill:currentColor}@media(max-width:600px){.apple-music-play{right:12px}}
 
 .apple-music-embed + p {margin-top:1.5rem!important}
 </style>
