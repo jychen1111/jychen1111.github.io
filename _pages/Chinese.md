@@ -21,15 +21,9 @@ redirect_from:
         font-style: italic;
     }
 
-.apple-music-embed {
-  width: 100%;
-  height: 120px;
-  overflow: hidden;
-}
+.apple-music-embed{width:100%;max-width:704px;height:120px;position:relative;overflow:hidden;border-radius:12px;background:#f7f6f3}.apple-music-embed img{display:block;width:100%;height:120px;object-fit:cover;pointer-events:none}.apple-music-play{position:absolute;right:18px;top:38px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#e9314e;color:#fff!important;text-decoration:none!important;box-shadow:0 3px 8px #8c24302a}.apple-music-play:hover{background:#c6203a}.apple-music-play:focus-visible{outline:3px solid #2563eb;outline-offset:4px}.apple-music-play svg{width:19px;height:19px;margin-left:3px;fill:currentColor}@media(max-width:600px){.apple-music-play{right:12px}}
 
-.apple-music-embed + p {
-  margin-top: 1.5rem !important;
-}
+.apple-music-embed + p {margin-top:1.5rem!important}
 </style>
 
 
@@ -38,14 +32,10 @@ redirect_from:
 
 
 <div class="apple-music-embed">
-  <iframe
-    allow="autoplay *; encrypted-media *;"
-    frameborder="0"
-    height="150"
-    style="width:125%;max-width:880px;overflow:hidden;background:transparent;transform:scale(0.8);transform-origin:top left;"
-    sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
-    src="https://embed.music.apple.com/tw/album/%E6%B4%BB%E7%9D%80%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E6%AD%BB%E4%BA%A1/1051208546?i=1051208558&l=zh-TW">
-  </iframe>
+  <img src="{{ base_path }}/images/music-zh.svg" width="704" height="120" alt="活著是最好的死亡 — 蔡健雅，Apple Music">
+  <a class="apple-music-play" href="https://music.apple.com/tw/album/%E6%B4%BB%E7%9D%80%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E6%AD%BB%E4%BA%A1/1051208546?i=1051208558&amp;l=zh-TW" target="_blank" rel="noopener noreferrer" aria-label="在 Apple Music 播放《活著是最好的死亡》（新标签页）" title="在 Apple Music 播放">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7c0-1 1.1-1.6 1.9-1.1l14 8.2c.9.5.9 1.8 0 2.3L7.9 21.3C7.1 21.8 6 21.2z"/></svg>
+  </a>
 </div>
 
   <p>我是陈俊沂，就读于上海交通大学媒体与传播学院，今年博一。我的导师是<a href="https://cfmhmc.github.io/yimou.github.io/">牟怡教授</a>。我同时是<span class="keyword-blue">未来媒体与人机传播实验室</span>的一员。</p>
