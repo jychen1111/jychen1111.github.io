@@ -18,27 +18,16 @@ redirect_from:
         font-weight: 700;  /* 粗体 */
     }
   
- .apple-music-embed {
-  width: 100%;
-  height: 120px;
-  overflow: hidden;
-}
+ .apple-music-embed{width:100%;max-width:704px;height:120px;position:relative;overflow:hidden;border-radius:12px;background:#f7f6f3}.apple-music-embed img{display:block;width:100%;height:120px;object-fit:cover;pointer-events:none}.apple-music-play{position:absolute;right:18px;top:38px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:#e9314e;color:#fff!important;text-decoration:none!important;box-shadow:0 3px 8px #8c24302a}.apple-music-play:hover{background:#c6203a}.apple-music-play:focus-visible{outline:3px solid #2563eb;outline-offset:4px}.apple-music-play svg{width:19px;height:19px;margin-left:3px;fill:currentColor}@media(max-width:600px){.apple-music-play{right:12px}}
 
-.apple-music-embed + p {
-  margin-top: 1.5rem !important;
-}
+.apple-music-embed + p {margin-top:1.5rem!important}
 </style>
 
 <div class="apple-music-embed">
-  <iframe
-    loading="lazy"
-    allow="autoplay *; encrypted-media *;"
-    frameborder="0"
-    height="150"
-    style="width:125%;max-width:880px;overflow:hidden;background:transparent;transform:scale(0.8);transform-origin:top left;"
-    sandbox="allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
-    src="https://embed.music.apple.com/tw/album/%E6%97%85%E8%A1%8C%E7%9A%84%E6%84%8F%E4%B9%89/818133884?i=818133904&l=zh-TW">
-  </iframe>
+  <img src="{{ base_path }}/images/music-en.svg" width="704" height="120" alt="旅行的意義 — 陳綺貞，Apple Music">
+  <a class="apple-music-play" href="https://music.apple.com/tw/album/%E6%97%85%E8%A1%8C%E7%9A%84%E6%84%8F%E4%B9%89/818133884?i=818133904&amp;l=zh-TW" target="_blank" rel="noopener noreferrer" aria-label="在 Apple Music 播放《旅行的意義》（新标签页）" title="在 Apple Music 播放">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.7c0-1 1.1-1.6 1.9-1.1l14 8.2c.9.5.9 1.8 0 2.3L7.9 21.3C7.1 21.8 6 21.2z"/></svg>
+  </a>
 </div>
 
 
