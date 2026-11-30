@@ -55,6 +55,30 @@
       }
     }
 
+    function scrollToAbout(updateHistory) {
+      window.clearTimeout(intentTimer);
+      scrollIntent = true;
+      setActive("about");
+
+      if (updateHistory && (window.location.hash || window.scrollY > 0)) {
+        window.history.pushState(
+          { section: "about" },
+          "",
+          window.location.pathname + window.location.search
+        );
+      }
+
+      window.scrollTo({
+        top: 0,
+        behavior: reducedMotion.matches ? "auto" : "smooth"
+      });
+
+      intentTimer = window.setTimeout(function () {
+        scrollIntent = false;
+        setActive(sectionAtViewport());
+      }, reducedMotion.matches ? 0 : 700);
+    }
+
     function scrollToResearch(updateHistory) {
       window.clearTimeout(intentTimer);
       scrollIntent = true;
@@ -75,6 +99,13 @@
       }, reducedMotion.matches ? 0 : 700);
     }
 
+    if (aboutLink) {
+      aboutLink.addEventListener("click", function (event) {
+        event.preventDefault();
+        scrollToAbout(true);
+      });
+    }
+
     researchLink.addEventListener("click", function (event) {
       event.preventDefault();
       scrollToResearch(true);
@@ -83,10 +114,7 @@
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("popstate", function () {
       if (window.location.hash === "#research") scrollToResearch(false);
-      else {
-        window.scrollTo({ top: 0, behavior: reducedMotion.matches ? "auto" : "smooth" });
-        setActive("about");
-      }
+      else scrollToAbout(false);
     });
 
     if (window.location.hash === "#research") {
