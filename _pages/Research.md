@@ -235,7 +235,7 @@ redirect_from:
   <div class="paper-content">
   <p class="paper-authors"><strong>Chen, J.</strong>, Dai, F., Mou, Y.</p>
   <h2 class="paper-title">AI Claims Authority: How Source and Corrective Strategy Shape Perceived Credibility in Combating Misinformation</h2>
-  <p class="paper-meta"><i>Journal of Broadcasting & Electronic Media</i> · 2026 · Q2 57/227</p>
+  <p class="paper-meta"><i>Journal of Broadcasting & Electronic Media, 70</i>(5), 863–881· 2026 · Q2 57/227</p>
   <p class="paper-translation" lang="zh-CN">AI宣称权威：信息来源和纠正策略如何影响打击不实资讯时的可信度</p>
   <div class="article-actions">
     <details class="abstract-details">
