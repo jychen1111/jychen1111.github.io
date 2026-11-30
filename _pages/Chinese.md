@@ -32,7 +32,7 @@ redirect_from:
 
 
 <div class="apple-music-embed">
-  <img src="{{ base_path }}/images/music-zh.svg" width="704" height="120" alt="活著是最好的死亡 — 蔡健雅，Apple Music">
+  <img src="{{ base_path }}/images/music-zh.svg?v=2" width="704" height="120" alt="活著是最好的死亡 — 蔡健雅，Apple Music">
   <a class="apple-music-play" href="https://music.apple.com/tw/album/%E6%B4%BB%E7%9D%80%E6%98%AF%E6%9C%80%E5%A5%BD%E7%9A%84%E6%AD%BB%E4%BA%A1/1051208546?i=1051208558&amp;l=zh-TW" target="_blank" rel="noopener noreferrer" aria-label="在 Apple Music 播放《活著是最好的死亡》（新标签页）" title="在 Apple Music 播放">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5a1 1 0 0 1 1.5-.86l12 7.5a1 1 0 0 1 0 1.72l-12 7.5A1 1 0 0 1 7 19.5z"/></svg>
   </a>
