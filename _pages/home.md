@@ -288,7 +288,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   <p class="paper-authors">Zeng, W., <strong>Chen, J.</strong>, Wen, N., Jiang, L. C.</p>
   <h2 class="paper-title">Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots</h2>
   <p class="paper-meta"><i>Computers in Human Behavior</i> · 2026（Forthcoming） · Q1 3/104</p>
-  <p class="paper-translation" lang="zh-CN">超越披露投入度：将“自我抽离”整合进向AI披露烦恼的潜在剖面分析</p>
+  <p class="paper-translation" lang="zh-CN">不止于倾诉投入：将“自我抽离”纳入向聊天机器人倾诉困扰的潜在剖面分析</p>
   <div class="article-actions">
   </div>
   </div>
@@ -318,7 +318,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   <p class="paper-authors"><strong>Chen, J.</strong>, Dai, F., Mou, Y.</p>
   <h2 class="paper-title">AI Claims Authority: How Source and Corrective Strategy Shape Perceived Credibility in Combating Misinformation</h2>
   <p class="paper-meta"><i>Journal of Broadcasting & Electronic Media, 70</i>(5), 863–881· 2026 · Q2 57/227</p>
-  <p class="paper-translation" lang="zh-CN">AI宣称权威：信息来源和纠正策略如何影响打击不实资讯时的可信度</p>
+  <p class="paper-translation" lang="zh-CN">人工智能宣称权威：信息来源和纠正策略如何影响打击不实资讯时的可信度</p>
   <div class="article-actions">
     <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="paper-abstract-2">Abstract</button>
     <a href="https://doi.org/10.1080/08838151.2026.2674221" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal Page</a>
@@ -383,7 +383,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   <p class="paper-authors"><strong>Chen, J.</strong>, Zeng, W., & Mou, Y.</p>
   <h2 class="paper-title">Nationalism Meets Machine Heuristics: Investigating the Effect of AI’s “Nationality” on the Perceived Credibility of AIGC</h2>
   <p class="paper-meta"><i>Technology in Society, 83</i>, 103032 · 2025 · Q1 1/275</p>
-  <p class="paper-translation" lang="zh-CN">民族主义遇上机器启发式：探索AI的“国籍”对AIGC感知可信度的影响</p>
+  <p class="paper-translation" lang="zh-CN">民族主义遇上机器启发式：探索人工智能的“国籍”对AIGC感知可信度的影响</p>
   <div class="article-actions">
     <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="paper-abstract-6">Abstract</button>
     <a href="https://doi.org/10.1016/j.techsoc.2025.103032" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal Page</a>
