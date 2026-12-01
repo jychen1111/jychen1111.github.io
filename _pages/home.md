@@ -190,7 +190,17 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   transition: color 0.2s ease;
 }
 
-.abstract-details[open] { flex-basis: 100%; }
+.article-actions { position: relative; }
+.abstract-details[open] { flex-basis: 100%; padding-top: 0; }
+.article-actions:has(.abstract-details[open]) > .publisher-link,
+.article-actions:has(.abstract-details[open]) > .pdf-link { position: absolute; top: 0; }
+.article-actions:has(.abstract-details[open]) > .publisher-link { left: 6.3rem; }
+.article-actions:has(.abstract-details[open]) > .pdf-link { left: 13.1rem; }
+.abstract-details[open] .abstract-panel { margin-top: 1.2rem; }
+@media (max-width: 380px) {
+  .article-actions:has(.abstract-details[open]) > .publisher-link { left: 5.4rem; }
+  .article-actions:has(.abstract-details[open]) > .pdf-link { left: 11.4rem; }
+}
 
 .abstract-details summary {
   list-style: none;
@@ -314,8 +324,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
       <summary>Abstract</summary>
       <p class="abstract-panel">Amid the politicization of science and the globalization of technological applications, does the national-origin label of AI authors affect their perceived credibility? Drawing on the tension between AI as an apolitical referee (machine heuristic) and AI as a geopolitical actor like humans (social identity theory and computers-are-social-actors paradigm), two online experiments were conducted in China to examine the role of author type (human, AI, and human-AI hybrid) and national-origin labels in scientific content with varying degrees of politicization. In a highly politicized context, domestic sources were preferred across all author types, with nationalism amplifying this preference. The effect of AI’s national-origin label was significant but weaker than that for human authors. In low-politicized contexts, the national-origin label no longer significantly affected AI credibility, while foreign humans were perceived as more credible. These findings highlight the intersecting dynamics of the scientific politicization and the public politicized understanding of AI technology.</p>
     </details>
-     <a href="https://journals.sagepub.com/doi/10.1177/09636625261477314" target="_blank" rel="noopener noreferrer" class="publisher-link">Publisher</a> 
-      <a href="{{ base_path }}/files/papers/PUS_Apolitical_referee.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">PDF</a>
+     <a href="https://journals.sagepub.com/doi/10.1177/09636625261477314" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal page</a> 
+      <a href="{{ base_path }}/files/papers/PUS_Apolitical_referee.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">Download PDF</a>
     
   </div>
   </div>
@@ -334,8 +344,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
       <summary>Abstract</summary>
       <p class="abstract-panel">AI has been increasingly deployed to combat misinformation, yet its credibility remains contested, partly due to overlooking the factor of corrective strategies. This study addresses this gap by conducting a 3 (source: human vs. AI vs. human-AI hybrid) × 2 (corrective strategy: evidence-based vs. authority-based) × 2 (topic: social vs. scientific) mixed-design experiment. Results showed that AI adopting authority-based strategies was associated with decreased credibility, while stronger machine heuristic beliefs and authoritarian personality mitigated this negative effect for AI and hybrid sources. Findings highlight the confounding role of corrective strategies in AI credibility scholarship, offering implications for automated misinformation correction.</p>
     </details>
-    <a href="https://doi.org/10.1080/08838151.2026.2674221" target="_blank" rel="noopener noreferrer" class="publisher-link">Publisher</a>
-    <a href="{{ base_path }}/files/papers/JBEM_AI_Claims_Authority.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">PDF</a>
+    <a href="https://doi.org/10.1080/08838151.2026.2674221" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal page</a>
+    <a href="{{ base_path }}/files/papers/JBEM_AI_Claims_Authority.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">Download PDF</a>
     
   </div>
   </div>
@@ -354,8 +364,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
       <summary>Abstract</summary>
       <p class="abstract-panel">The fear of death is a fundamental human anxiety. From the perspective of terror management theory (TMT), this study examines the potential of music to alleviate death anxiety. We conducted a 2 (salience: mortality vs. control) × 2 (song type: nostalgic vs. non-nostalgic) × 2 (relationship type: romantic vs. parent-child) between-subjects factorial experiment with 335 middle-aged participants (ages 35-40) who were married, had children, and had living parents. Multiple interaction effects among mortality salience, nostalgia, and relationship type indicated that romantic songs, especially nostalgic romantic songs, were more effective in reducing death anxiety than parent-child relationship songs. The findings highlight the defensive function of romantic relationship songs within the TMT framework, offering new insights for clinical interventions and public mental health practices aimed at managing death anxiety.</p>
     </details>
-    <a href="https://doi.org/10.1080/10410236.2025.2544987" target="_blank" rel="noopener noreferrer" class="publisher-link">Publisher</a>
-    <a href="{{ base_path }}/files/papers/HC_Love_Over_Fear.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">PDF</a>
+    <a href="https://doi.org/10.1080/10410236.2025.2544987" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal page</a>
+    <a href="{{ base_path }}/files/papers/HC_Love_Over_Fear.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">Download PDF</a>
     
   </div>
   </div>
@@ -373,8 +383,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
       <summary>Abstract</summary>
       <p class="abstract-panel">Online dating offers users with different political affiliations opportunities to meet, triggering a growing need for political partner-vetting to maintain political homophily, as shared political affiliations hint that they have similar views on social affairs and similar moral foundations. Meanwhile, dating algorithms are likewise screening potential partners based on similarity matching. Therefore, there is a tension between users’ beliefs in the algorithm’s capacity to identify a compatible mate (defined as algorithmic belief) and their information-seeking behavior of partner-vetting. This study examines this association and its emotional outcomes among users with different mixed dating motivations. With the nationally representative data from the Pew Research Center, we clustered three motivational types of users: non-love seekers, long-term relationship (LTR) sticklers and balanced users. Non-love seekers’ algorithmic belief is reversely related to political partner-vetting and excitement. LTR sticklers’ algorithmic belief is positively associated with partner-vetting and worse emotional outcomes. This study highlights the negative effects of algorithmic beliefs in online dating, shedding light on how technology and politics work together to influence online intimacy.</p>
     </details>
-    <a href="https://doi.org/10.1080/19331681.2025.2592126" target="_blank" rel="noopener noreferrer" class="publisher-link">Publisher</a>
-    <a href="{{ base_path }}/files/papers/JITP_Trusting_dating%20algorithms_in_love_and_politics.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">PDF</a>
+    <a href="https://doi.org/10.1080/19331681.2025.2592126" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal page</a>
+    <a href="{{ base_path }}/files/papers/JITP_Trusting_dating%20algorithms_in_love_and_politics.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">Download PDF</a>
     
   </div>
   </div>
@@ -392,8 +402,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
       <summary>Abstract</summary>
       <p class="abstract-panel">Body positivity is a movement that promotes acceptance and appreciation of all body types. While previous research has explored the role of different model body types in promoting body positivity, there is no clear consensus on whether average-sized or plus-sized models would generate more positive outcomes. Moreover, most studies have focused on Western populations, leaving a gap in understanding within non-Western contexts. Average-sized models are often associated with assimilation effects, whereas plus-sized models are linked to downward comparison effects. Firstly, this study compared the influence of average-sized versus plus-sized models on body appreciation. Secondly, it also investigated how content focus—either aesthetic or functionality-based—influences body appreciation, and whether body size and content focus interact. Finally, the study explored the moderating role of self-esteem in shaping women's responses to model body size and content focus. Based on a 2 (average vs. plus-sized model) × 2 (aesthetic vs. functionality-focused content) experiment with 354 Chinese women, the findings showed that plus-sized models led to higher levels of body appreciation. Although content focus alone did not yield significant differences, an interaction effect emerged: plus-sized models paired with aesthetic-focused content led to greater body appreciation than the same content presented with average-sized models. Additionally, the study revealed a moderating effect of self-esteem on women's preferences for models and content. Women with high self-esteem preferred average-sized models and aesthetic-focused content, while those with low self-esteem favored plus-sized models and functionality-focused content. These findings have practical implications for promoting positive body image among women.</p>
     </details>
-    <a href="https://doi.org/10.1016/j.bodyim.2025.101985" target="_blank" rel="noopener noreferrer" class="publisher-link">Publisher</a>
-    <a href="{{ base_path }}/files/papers/BI_Beauty_knows_no%20bounds.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">PDF</a>
+    <a href="https://doi.org/10.1016/j.bodyim.2025.101985" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal page</a>
+    <a href="{{ base_path }}/files/papers/BI_Beauty_knows_no%20bounds.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">Download PDF</a>
     
   </div>
   </div>
@@ -411,8 +421,8 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
       <summary>Abstract</summary>
       <p class="abstract-panel">Against the backdrop of politicizing science and technology, it has nevertheless become a common practice to employ AI tools in political communication. This study delves into the tension between the supposedly high credibility of AI-generated content (AIGC) with its perceived objectivity and the potentially devastating impact of politicized tools. Specifically, we investigate the disparities in the perceived credibility of AIGC, stemming from various source types and nationalities. Using an online experiment conducted in China, we found that Chinese AI sources and human-AI hybrid sources with consistent Chinese national identity were perceived as more credible than their foreign (American) counterparts, whose effects were fully mediated by machine heuristics. In contrast, less credibility was directly attributed to human-AI hybrid sources with inconsistent human-AI nationalities (e.g., a Chinese journalist using American AI). Furthermore, although foreign sources were generally seen as less credible, the presence of AI in the source moderated this negative effect. These findings indicated users' perceptions of the political dimensions of AI technology.</p>
     </details>
-    <a href="https://doi.org/10.1016/j.techsoc.2025.103032" target="_blank" rel="noopener noreferrer" class="publisher-link">Publisher</a>
-    <a href="{{ base_path }}/files/papers/TIS_Nationalism_meets%20machine_heuristics.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">PDF</a>
+    <a href="https://doi.org/10.1016/j.techsoc.2025.103032" target="_blank" rel="noopener noreferrer" class="publisher-link">Journal page</a>
+    <a href="{{ base_path }}/files/papers/TIS_Nationalism_meets%20machine_heuristics.pdf" target="_blank" rel="noopener noreferrer" class="pdf-link">Download PDF</a>
     
   </div>
   </div>
