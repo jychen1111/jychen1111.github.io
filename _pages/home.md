@@ -192,6 +192,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
 
 .abstract-details summary {
   list-style: none;
+  text-decoration: none !important;
 }
 
 .abstract-details summary::-webkit-details-marker {
@@ -207,7 +208,6 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   content: "▴";
 }
 
-.abstract-details summary:hover,
 .publisher-link:hover,
 .pdf-link:hover {
   color: #1d4ed8 !important;
