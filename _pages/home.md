@@ -287,6 +287,17 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
 
 <h1 style="margin-top: 2.2rem; margin-bottom: 1.5rem;">Peer-reviewed journal articles</h1>
 
+<div class="reference-card">
+  <span class="paper-number">7.</span>
+  <div class="paper-content">
+  <p class="paper-authors">Zeng, W., <strong>Chen, J.</strong>, Wen, N., Jiang, L. C.</p>
+  <h2 class="paper-title">Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots</h2>
+  <p class="paper-meta"><i>Computers in Human Behavior</i> · 2026（Forthcoming） · Q1 3/104</p>
+  <p class="paper-translation" lang="zh-CN">超越披露投入度：将“自我抽离”整合进向AI披露烦恼的潜在剖面分析</p>
+  <div class="article-actions">
+  </div>
+</div>
+
 
 <div class="reference-card">
   <span class="paper-number">6.</span>
@@ -312,7 +323,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   <div class="paper-content">
   <p class="paper-authors"><strong>Chen, J.</strong>, Dai, F., Mou, Y.</p>
   <h2 class="paper-title">AI Claims Authority: How Source and Corrective Strategy Shape Perceived Credibility in Combating Misinformation</h2>
-  <p class="paper-meta"><i>Journal of Broadcasting & Electronic Media</i> · 2026 · Q2 57/227</p>
+  <p class="paper-meta"><i>Journal of Broadcasting & Electronic Media, 70</i>(5), 863–881· 2026 · Q2 57/227</p>
   <p class="paper-translation" lang="zh-CN">AI宣称权威：信息来源和纠正策略如何影响打击不实资讯时的可信度</p>
   <div class="article-actions">
     <details class="abstract-details">
