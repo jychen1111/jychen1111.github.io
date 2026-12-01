@@ -190,7 +190,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   transition: color 0.2s ease;
 }
 
-.abstract-details { flex-basis: 100%; }
+.abstract-details[open] { flex-basis: 100%; }
 
 .abstract-details summary {
   list-style: none;
