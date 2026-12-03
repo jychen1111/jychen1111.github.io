@@ -296,7 +296,7 @@ My research focuses on three keywords: *Politics*, *Technology*, and *Informatio
   <div class="paper-content">
   <p class="paper-authors">Zeng, W., <strong>Chen, J.</strong>, Wen, N., Jiang, L. C.</p>
   <h2 class="paper-title">Beyond Disclosure Engagement: Integrating Self-Distancing into Latent Profiles of Distress Disclosure to Chatbots</h2>
-  <p class="paper-meta"><i>Computers in Human Behavior</i> · 2026（Forthcoming） · Q1 3/104</p>
+  <p class="paper-meta"><i>Computers in Human Behavior</i> · 2026 · Q1 3/104</p>
   <p class="paper-translation" lang="zh-CN">不止于倾诉投入：将“自我抽离”纳入向聊天机器人倾诉困扰的潜在剖面分析</p>
   <div class="article-actions">
     <button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="paper-abstract-2">Abstract</button>
