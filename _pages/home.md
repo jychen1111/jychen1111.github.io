@@ -33,7 +33,7 @@ redirect_from:
 
 My name is Junyi Chen. I am currently a first-year Ph.D. student at Shanghai Jiao Tong University, affiliated with the **[Center for Future Media & Human-Machine Communication](https://cfmhmc.github.io/)** in the School of Media and Communication, and advised by **[Prof. Yi Mou](https://cfmhmc.github.io/yimou.github.io/)**. 
 
-My research centers on human-machine communication and examines <span class="keyword-blue">AIGC, human-computer interaction, and broader media effects from socio-political perspectives</span>. My research have been published in leading SSCI journals, including *Technology in Society*, *Public Understanding of Science*, *Computers in Human Behavior*, *Journal of Information Technology & Politics*, and *Journal of Broadcasting & Electronic Media*. I also serve as an peer reviewer for several academic journals, such as *Public Understanding of Science* and *Humanities and Social Sciences Communications*.
+I focus on human-machine communication and examines <span class="keyword-blue">AIGC, human-computer interaction, and broader media effects from socio-political perspectives</span>. My research have been published in leading SSCI journals, including *Technology in Society*, *Public Understanding of Science*, *Computers in Human Behavior*, *Journal of Information Technology & Politics*, and *Journal of Broadcasting & Electronic Media*. I also serve as an peer reviewer for several academic journals, such as *Public Understanding of Science* and *Humanities and Social Sciences Communications*.
 
 Outside academia, I am an avid live music enthusiast. Since 2023, I have attended around 70 live music shows. Tanya Chua is my favorite singer from Singapore, which is also the origin of my English name.
 
