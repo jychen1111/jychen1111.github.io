@@ -33,11 +33,9 @@ redirect_from:
 
 My name is Junyi Chen. I am currently a first-year Ph.D. student at Shanghai Jiao Tong University, affiliated with the **[Center for Future Media & Human-Machine Communication](https://cfmhmc.github.io/)** in the School of Media and Communication, and advised by **[Prof. Yi Mou](https://cfmhmc.github.io/yimou.github.io/)**. 
 
-My research centers on human-machine communication and examines <span class="keyword-blue">AIGC, human-computer interaction, and broader media effects from socio-political perspectives</span>. My work has been published in leading SSCI journals such as *Technology in Society*, *Public Understanding of Science* and *Journal of Information Technology & Politics*.
+My research centers on human-machine communication and examines <span class="keyword-blue">AIGC, human-computer interaction, and broader media effects from socio-political perspectives</span>. My research have been published in leading SSCI journals, including *Technology in Society*, *Public Understanding of Science*, *Computers in Human Behavior*, *Journal of Information Technology & Politics*, and *Journal of Broadcasting & Electronic Media*. I also serve as an anonymous peer reviewer for various academic journals, such as *Public Understanding of Science* and *Humanities and Social Sciences Communications*.
 
 Outside academia, I am an avid live music enthusiast. Since 2023, I have attended around 70 live music shows. Tanya Chua is my favorite singer from Singapore, which is also the origin of my English name.
-
-My research have been published in several top-tier international journals, including *Technology in Society*, *Public Understanding of Science*, *Computers in Human Behavior*, *Journal of Information Technology & Politics*, and *Journal of Broadcasting & Electronic Media*. I also serve as an anonymous peer reviewer for various academic journals, such as *Public Understanding of Science* and *Humanities and Social Sciences Communications*.
 
 <div lang="zh-CN">
 Hi，我是陈俊沂。我就读于上海交通大学媒体与传播学院，现在博士一年级，导师是<a href="https://cfmhmc.github.io/yimou.github.io/">牟怡教授</a>。我的研究聚焦于人机传播，试图从<span class="keyword-blue">社会、政治、文化</span>的因素，综合考察 AI 说服、人机互动，以及更广泛的媒介效果议题。欢迎和我联系 <span class="keyword-blue">jy.chen@sjtu.edu.cn</span>！
