@@ -26,7 +26,7 @@ redirect_from:
 <div class="apple-music-embed">
   <img src="{{ base_path }}/images/music-en.svg" width="704" height="120" alt="旅行的意義 — 陳綺貞，Apple Music">
   <a class="apple-music-play" href="https://music.apple.com/tw/album/%E6%97%85%E8%A1%8C%E7%9A%84%E6%84%8F%E4%B9%89/818133884?i=818133904&amp;l=zh-TW" target="_blank" rel="noopener noreferrer" aria-label="在 Apple Music 播放《旅行的意義》（新标签页）" title="在 Apple Music 播放">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5a1 1 0 0 1 1.5-.86l12 7.5a1 1 0 0 1 0 1.72l-12 7.5A1 1 0 0 1 7 19.5z"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5a1 1 0 0 1 1.5-.86l12 7.5a1 1 0 0 1 0 1.72l-12 7.5A1 1 0 0 1 6 19.5z"/></svg>
   </a>
 </div>
 
